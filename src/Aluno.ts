@@ -1,10 +1,8 @@
 class Aluno {
-    // atributos
     private nome: string;
     private matricula: number;
     private curso: string;
 
-    // método construtor
     constructor(
         _nome: string,
         _matricula: number,
@@ -15,7 +13,6 @@ class Aluno {
         this.curso = _curso;
     }
 
-    // método
     public estudar(materia: string): void {
         console.log(`O aluno ${this.nome} está estudando sobre ${materia}.`);
     }
